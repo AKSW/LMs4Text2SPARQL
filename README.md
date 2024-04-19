@@ -46,3 +46,15 @@ Then you can run the benchmark for a given dataset with:
 ```bash
 make run-orga
 ```
+
+## how to cite
+If you want to reference our work, please cite the related paper "Leveraging small language models for Text2SPARQLtasks to improve the resilience of AI assistance" by Felix Brei et al accepted for publication in the [workshop D2R2@ESWC2024](https://2024.d2r2.aksw.org/):
+```bibtex
+@InProceedings{Brei2024LeveragingSmallLanguage,
+  author    = {Brei, Felix and Frey, Johannes and Meyer, Lars-Peter},
+  booktitle = {Proceedings of the Third International Workshop on Linked Data-driven Resilience Research 2024 (D2R2'24), colocated with ESWC 2024},
+  title     = {Leveraging small language models for Text2SPARQLtasks to improve the resilience of AI assistance},
+  year      = {2024},
+  comment   = {accepted for publication},
+}
+```
